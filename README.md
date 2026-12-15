@@ -74,3 +74,4 @@ Yes. Projects from 2.5 and 2.6 open with their sound and macro settings intact. 
 Arturia and Augmented Grand Piano are trademarks of Arturia. Windows is a trademark of Microsoft Corporation. All other product names belong to their respective owners. Feature availability and behavior may differ by plugin host and installed version.
 
 <!-- m:cebdbdf9f6 -->
+
